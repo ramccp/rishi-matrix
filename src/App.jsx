@@ -5,7 +5,7 @@ import MatrixAdditionVisualizer from "../MatrixAdditionVisualizer"
 function App() {
   return (
     <>
-      {/* <PalindromeVisualizer/> */}
+      <PalindromeVisualizer/>
       <MatrixAdditionVisualizer/>
     </>
   )
